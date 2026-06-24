@@ -1,0 +1,96 @@
+{
+  "FirstName": "John",
+  "LastName": "Doe",
+  "pinCode": "5544",
+  "cardDetails": {
+    "CardNumber": "1234-5678-9012-3456",
+    "ExpirationDate": "12/27",
+    "CVC": "557"
+  },
+  "TransactionHistory": [
+    {
+      "TransactionDate": "2026-06-24T22:47:20.8900053+04:00",
+      "TransactionType": "Deposit",
+      "AmountGEL": 100,
+      "AmountUSD": 0,
+      "AmountEUR": 0
+    },
+    {
+      "TransactionDate": "2026-06-24T23:01:14.9692508+04:00",
+      "TransactionType": "Deposit",
+      "AmountGEL": 0,
+      "AmountUSD": 11,
+      "AmountEUR": 0
+    },
+    {
+      "TransactionDate": "2026-06-24T23:01:43.0412038+04:00",
+      "TransactionType": "Deposit",
+      "AmountGEL": 0,
+      "AmountUSD": 0,
+      "AmountEUR": 1000
+    },
+    {
+      "TransactionDate": "2026-06-24T23:02:02.765315+04:00",
+      "TransactionType": "GetAmount",
+      "AmountGEL": 0,
+      "AmountUSD": 0,
+      "AmountEUR": -500
+    },
+    {
+      "TransactionDate": "2026-06-24T23:02:20.9395529+04:00",
+      "TransactionType": "Convert",
+      "AmountGEL": -50,
+      "AmountUSD": 0,
+      "AmountEUR": 0
+    },
+    {
+      "TransactionDate": "2026-06-24T23:02:20.9395564+04:00",
+      "TransactionType": "Convert",
+      "AmountGEL": 0,
+      "AmountUSD": 18.50,
+      "AmountEUR": 0
+    },
+    {
+      "TransactionDate": "2026-06-24T23:05:46.9725455+04:00",
+      "TransactionType": "Deposit",
+      "AmountGEL": 1000,
+      "AmountUSD": 0,
+      "AmountEUR": 0
+    },
+    {
+      "TransactionDate": "2026-06-24T23:06:19.7776252+04:00",
+      "TransactionType": "GetAmount",
+      "AmountGEL": -300,
+      "AmountUSD": 0,
+      "AmountEUR": 0
+    },
+    {
+      "TransactionDate": "2026-06-24T23:07:04.6087519+04:00",
+      "TransactionType": "GetAmount",
+      "AmountGEL": -100,
+      "AmountUSD": 0,
+      "AmountEUR": 0
+    },
+    {
+      "TransactionDate": "2026-06-24T23:07:09.9830828+04:00",
+      "TransactionType": "Deposit",
+      "AmountGEL": 0,
+      "AmountUSD": 500,
+      "AmountEUR": 0
+    },
+    {
+      "TransactionDate": "2026-06-24T23:07:19.0279517+04:00",
+      "TransactionType": "Convert",
+      "AmountGEL": 0,
+      "AmountUSD": -200,
+      "AmountEUR": 0
+    },
+    {
+      "TransactionDate": "2026-06-24T23:07:19.0279552+04:00",
+      "TransactionType": "Convert",
+      "AmountGEL": 0,
+      "AmountUSD": 0,
+      "AmountEUR": 172.00
+    }
+  ]
+}
